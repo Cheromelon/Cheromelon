@@ -82,7 +82,7 @@ If you're building something interesting, I'd love to connect.
 ## 📫 Let's Connect
 
 * GitHub: https://github.com/Cheromelon
-* LinkedIn: https://linkedin.com/in/Cherith Nannuru
+* LinkedIn: https://linkedin.com/in/chervith-nannuru
 * Email: [nannuruchervith@gmail.com](mailto:your.email@example.com)
 
 ---

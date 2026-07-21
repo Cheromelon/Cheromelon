@@ -1,108 +1,133 @@
-# Hey, I'm Chervith 👋
+# Chervith Nannuru
 
-I'm a Machine Learning Engineer who enjoys turning ideas into products.
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Python-blue)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-PyTorch-red)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-OpenCV-green)
+![LLMs](https://img.shields.io/badge/Large%20Language%20Models-Transformers-orange)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00)
 
-My work sits at the intersection of Machine Learning, Deep Learning, and Software Engineering. I enjoy building intelligent systems, training neural networks, analyzing data, and creating applications that people can actually use.
+Machine Learning engineer interested in building intelligent systems and understanding how modern AI models work under the hood.
 
-I believe the best AI projects are not just accurate models—they solve real problems.
+My interests include machine learning, deep learning, computer vision, natural language processing, and large language models. Alongside building end-to-end ML applications, I enjoy implementing core algorithms from scratch to better understand the mathematics and engineering behind them.
 
 ---
 
-## What I Do
+## Technical Interests
 
-* Machine Learning & Deep Learning
-* Neural Network Design and Training
-* Computer Vision
-* Data Analysis & Visualization
-* Python Development
-* Full-Stack Web Development
+- Machine Learning
+- Deep Learning
+- Large Language Models
+- Computer Vision
+- Natural Language Processing
+- Neural Network Training
+- Data Analysis
+- Model Deployment
 
 ---
 
 ## Tech Stack
 
+### Languages
+
+- Python
+- Java
+- JavaScript
+- SQL
+
 ### Machine Learning
 
-* Python
-* NumPy
-* Pandas
-* Scikit-Learn
-* TensorFlow
-* PyTorch
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- NumPy
+- Pandas
 
-### Data Science
+### Computer Vision
 
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+- OpenCV
 
 ### Web Development
 
-* HTML
-* CSS
-* JavaScript
+- HTML
+- CSS
+- JavaScript
+- FastAPI
 
 ### Tools
 
-* Git
-* GitHub
-* VS Code
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
 
 ---
 
 ## Featured Projects
 
-### Human Annotation Learning Project
+### LLM From Scratch
 
-Explored soft labels and human uncertainty in image classification datasets.
+Implemented the core components of a GPT-style decoder-only Transformer in PyTorch, including tokenization, self-attention, multi-head attention, transformer blocks, language model training, and GPT fine-tuning for spam classification.
 
-**Highlights**
+**Key concepts**
 
-* Deep learning experimentation
-* Soft-label learning
-* Model evaluation using KL Divergence
-* CIFAR-10 based research
-
----
-
-
-
-## What I'm Looking For
-
-I'm actively interested in:
-
-* Remote Machine Learning Engineer roles
-* AI/Deep Learning opportunities
-* Open-source collaborations
-
-If you're building something interesting, I'd love to connect.
+- Self Attention
+- Multi Head Attention
+- Transformer Architecture
+- GPT Training
+- Language Modeling
+- Fine-tuning
 
 ---
 
-## 📫 Let's Connect
+### Potato Leaf Disease Classification
 
-* GitHub: https://github.com/Cheromelon
-* LinkedIn: https://linkedin.com/in/chervith-nannuru
-* Email: [nannuruchervith@gmail.com](mailto:your.email@example.com)
+Built an end-to-end deep learning application for potato disease classification using transfer learning with ResNet50. Deployed the model through a FastAPI backend with a web interface for real-time inference.
+
+**Tech**
+
+TensorFlow • Keras • FastAPI • HTML • CSS • JavaScript
 
 ---
 
-### A Small Philosophy
+### Human Annotation Learning
 
-I enjoy solving difficult problems, learning continuously, and building technology that creates real impact. Every project in this profile is part of that journey.
+Studied soft-label learning by modeling annotation uncertainty on image classification datasets.
 
+**Focus Areas**
 
-<!--
-**Cheromelon/Cheromelon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Human uncertainty
+- Soft labels
+- KL Divergence
+- CIFAR-10
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+
+- Large Language Models
+- Distributed Training
+- Instruction Fine-tuning
+- Retrieval-Augmented Generation (RAG)
+- Reinforcement Learning from Human Feedback (RLHF)
+
+---
+
+## Looking For
+
+- Machine Learning Engineer Internships
+- AI Research Internships
+- ML Engineer Roles
+- Open Source Collaboration
+
+---
+
+## Contact
+
+GitHub  
+https://github.com/Cheromelon
+
+LinkedIn  
+https://linkedin.com/in/chervith-nannuru
+
+Email  
+nannuruchervith@gmail.com

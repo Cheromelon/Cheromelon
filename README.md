@@ -51,7 +51,7 @@ My interests include machine learning, deep learning, computer vision, natural l
 - HTML
 - CSS
 - JavaScript
-- FastAPI
+- RestAPI
 
 ### Tools
 

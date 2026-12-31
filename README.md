@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/hero.png" alt="Chervith Nannuru — AI/ML Pipelines, RAG Systems &amp; Backend APIs" width="100%" />
+  <img src="./assets/hero.png" alt="Chervith Nannuru — B.Tech CS at Mahindra University" width="100%" />
 </p>
 
 <p align="center">
   <img src="./assets/skills.png" alt="Technical Stack" width="100%" />
 </p>
 
-<h2 align="center">Featured Projects</h2>
+<h2 align="center">Selected Work</h2>
 
 <p align="center">
   <a href="https://github.com/Cheromelon/The-Relay"><img src="./assets/project-relay.png" alt="The Relay (InterFlow) — Async RAG &amp; LLM Inference Pipeline" width="49%" /></a>
@@ -17,8 +17,12 @@
   <a href="https://github.com/Cheromelon/Lost-and-Found-Website"><img src="./assets/project-lostfound.png" alt="Campus Lost &amp; Found Website" width="99%" /></a>
 </p>
 
+<h2 align="center">Live Problem Solving</h2>
+
 <p align="center">
-  <img src="./assets/insights.png" alt="Engineering Insights — LeetCode &amp; System Benchmarks" width="100%" />
+  <a href="https://leetcode.com/u/Chervith1/">
+    <img src="https://leetcard.jacoblin.cool/Chervith1?theme=light&amp;font=Merriweather&amp;ext=heatmap" alt="Chervith1 Live LeetCode Stats" width="66%" />
+  </a>
 </p>
 
 <p align="center">
